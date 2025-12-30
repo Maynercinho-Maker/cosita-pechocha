@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Así de hermosa eres</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="sorpresa">
+
+<!-- MÚSICA (se fuerza al cargar) -->
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="escena">
+  <div class="halo"></div>
+
+  <div class="campana">
+    <div class="rosa-viva">
+      <div class="petalo-grande p1"></div>
+      <div class="petalo-grande p2"></div>
+      <div class="petalo-grande p3"></div>
+      <div class="petalo-grande p4"></div>
+      <div class="petalo-grande p5"></div>
+
+      <div class="tallo"></div>
+      <div class="hoja h1"></div>
+      <div class="hoja h2"></div>
+    </div>
+  </div>
+
+  <!-- PÉTALOS FLOTANDO -->
+  <span class="petalo-f"></span>
+  <span class="petalo-f"></span>
+  <span class="petalo-f"></span>
+  <span class="petalo-f"></span>
+  <span class="petalo-f"></span>
+  <span class="petalo-f"></span>
+</div>
+
+<p class="texto-rosa">Así de hermosa eres</p>
+
+<script>
+  // FORZAR MÚSICA
+  const audio = document.getElementById("musica");
+  document.body.addEventListener("click", () => {
+    audio.play();
+  });
+  audio.play().catch(()=>{});
+</script>
+
+</body>
+</html>

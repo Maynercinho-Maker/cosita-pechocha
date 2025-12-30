@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Vida Denisse</title>
+
+  <!-- FUENTES -->
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inicio">
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="contenedor">
+
+  <h1 class="nombre">Denisse Alisson</h1>
+
+  <!-- FOTO -->
+  <img src="Mayner.jpg" alt="Mayner" class="foto">
+
+  <!-- TEXTO -->
+  <p class="texto">
+    Feliz vida amor mío, quiero que Dios te proteja siempre y te mantenga con salud
+    para poder disfrutar muchas cosas juntos. Espero que esto te guste, te amo
+    demasiado mi amorsote precioso y quiero que sepas que eres una mujer divina,
+    llena de amor y muchas cosas. Quiero que este día no sea un día cualquiera y
+    estés feliz por siempre.<br><br>
+
+    Denisse, te has convertido en uno de mis pilares y por eso quiero decirte que
+    te adoro y que sigas siendo esa excelente mujer a pesar de muchas cosas y te
+    mantengas firme siempre. Te amo preciosota, eres la luz de mi sendero.
+    <br><br>
+    Te amo &lt;3
+  </p>
+
+  <!-- CONTADORES -->
+  <div class="contadores">
+    <div>
+      <h3>Tiempo que llevas siendo una estrella hermosa</h3>
+      <p id="nacimiento"></p>
+    </div>
+
+    <div>
+      <h3>Tiempo que llevamos siendo novios</h3>
+      <p id="novios"></p>
+    </div>
+  </div>
+
+  <!-- FRASES -->
+  <div class="frases" id="frase"></div>
+
+  <!-- BOTÓN TE AMO -->
+  <button class="btn" onclick="mostrarAmor()">Te amo</button>
+
+  <div id="pregunta" class="oculto">
+    <p class="preg">¿Tú me amas?</p>
+    <button class="btn mini" onclick="respuestaSi()">Sí</button>
+    <button class="btn mini" onclick="respuestaNo()">No</button>
+  </div>
+
+  <div id="respuesta"></div>
+
+  <!-- BOTÓN SORPRESA -->
+  <button class="btn sorpresa" onclick="irSorpresa()">
+    Te tengo una sorpresa
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
